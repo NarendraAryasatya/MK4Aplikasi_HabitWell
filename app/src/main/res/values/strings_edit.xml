@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Header dan kartu utama -->
+    <string name="edit_title">Edit Habit</string>
+    <string name="edit_switching">Switching: %1$s</string>
+    <string name="edit_hero_info">Active habit • %1$dd streak • %2$s</string>
+    <string name="edit_created_today">Created today</string>
+    <string name="edit_created_one">Created 1 day ago</string>
+    <string name="edit_created_days">Created %1$d days ago</string>
+    <string name="edit_streak_short">%1$dd</string>
+
+    <!-- Formulir -->
+    <string name="edit_name_label">Habit Name <font color="#BA1A1A">*</font></string>
+    <string name="edit_description">Description</string>
+    <string name="edit_icon_title">Icon &amp; Accent</string>
+    <string name="edit_icon_hint">Tap to swap the active icon visual</string>
+    <string name="edit_more">More</string>
+    <string name="edit_selected">Selected: %1$s</string>
+    <string name="edit_target">Target Goal</string>
+    <string name="edit_frequency">Frequency</string>
+    <string name="edit_one_day">1 day / week</string>
+    <string name="edit_days_week">%1$d days / week</string>
+    <string name="edit_select_all">Select All</string>
+    <string name="edit_schedule">Weekly Schedule</string>
+    <string name="edit_active">%1$d of 7 active</string>
+
+    <!-- Pengingat -->
+    <string name="edit_reminder">Reminder Alert</string>
+    <string name="edit_reminder_hint">Gentle prompt during %1$s routine</string>
+    <string name="part_morning">morning</string>
+    <string name="part_afternoon">afternoon</string>
+    <string name="part_evening">evening</string>
+    <string name="part_night">night</string>
+    <string name="edit_trigger">Scheduled Trigger</string>
+    <string name="edit_vibrate">Vibrate with gentle chime</string>
+
+    <!-- Tombol, Danger Area, dan pesan -->
+    <string name="edit_save_changes">Save Changes</string>
+    <string name="edit_danger">Danger Area</string>
+    <string name="edit_danger_streak">Deleting this habit permanently clears your current %1$d-day streak and logged records.</string>
+    <string name="edit_danger_plain">Deleting this habit permanently clears all of its logged records.</string>
+    <string name="edit_saved">Changes saved</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_message">Your changes to \"%1$s\" have not been saved.</string>
+    <string name="discard_confirm">Discard</string>
+    <string name="discard_cancel">Keep Editing</string>
+</resources>

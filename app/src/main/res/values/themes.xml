@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema dasar: selalu terang, HabitWell tidak memiliki mode gelap -->
+    <style name="Base.Theme.HabbitWell_Final_revisi" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/mint</item>
+        <item name="colorOnPrimaryContainer">@color/primary_dark</item>
+
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/mint</item>
+        <item name="colorOnSecondaryContainer">@color/primary_dark</item>
+
+        <item name="colorTertiary">@color/amber_dark</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">@color/amber</item>
+        <item name="colorOnTertiaryContainer">@color/amber_dark</item>
+
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorSurface">@color/background</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorSurfaceContainerLowest">@color/surface</item>
+        <item name="colorSurfaceContainerLow">@color/surface_muted</item>
+        <item name="colorSurfaceContainer">@color/surface_muted</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_variant</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_variant</item>
+        <item name="colorOutline">@color/text_hint</item>
+        <item name="colorOutlineVariant">@color/outline</item>
+
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/error_container</item>
+        <item name="colorOnErrorContainer">@color/error</item>
+
+        <item name="android:windowBackground">@color/background</item>
+
+        <!-- Font bawaan aplikasi: Inter -->
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.HabitWell.BodyLarge</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.HabitWell.LabelLarge</item>
+    </style>
+
+    <style name="Theme.HabbitWell_Final_revisi" parent="Base.Theme.HabbitWell_Final_revisi">
+        <item name="android:windowAnimationStyle">@style/Animation.HabitWell.None</item>
+    </style>
+
+    <style name="Animation.HabitWell.None" parent="@android:style/Animation">
+        <item name="android:activityOpenEnterAnimation">@anim/none</item>
+        <item name="android:activityOpenExitAnimation">@anim/none</item>
+        <item name="android:activityCloseEnterAnimation">@anim/none</item>
+        <item name="android:activityCloseExitAnimation">@anim/none</item>
+        <item name="android:taskOpenEnterAnimation">@anim/none</item>
+        <item name="android:taskOpenExitAnimation">@anim/none</item>
+        <item name="android:taskCloseEnterAnimation">@anim/none</item>
+        <item name="android:taskCloseExitAnimation">@anim/none</item>
+    </style>
+</resources>

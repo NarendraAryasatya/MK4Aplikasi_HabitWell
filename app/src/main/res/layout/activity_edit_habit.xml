@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    tools:context=".EditHabitActivity">
+
+    <!-- Header: tombol X, judul, tombol Save -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="16dp">
+
+        <ImageButton
+            android:id="@+id/btnClose"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/add_close"
+            android:scaleType="center"
+            android:src="@drawable/ic_close" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:fontFamily="@font/epilogue_semibold"
+            android:text="@string/edit_title"
+            android:textColor="@color/primary_dark"
+            android:textSize="18sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveTop"
+            style="@style/Widget.HabitWell.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:minHeight="36dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="@string/add_save"
+            android:textSize="14sp"
+            app:backgroundTint="@color/primary_dark"
+            app:cornerRadius="18dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/scrollForm"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- focusableInTouchMode mencegah keyboard langsung muncul -->
+        <LinearLayout
+            android:id="@+id/formContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusableInTouchMode="true"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <!-- Pilih habit lain -->
+            <TextView
+                android:id="@+id/tvSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_time_pill"
+                android:backgroundTint="@color/date_chip"
+                android:clickable="true"
+                android:drawableStart="@drawable/ic_swap"
+                android:drawableEnd="@drawable/ic_chevron_down"
+                android:drawablePadding="8dp"
+                android:ellipsize="end"
+                android:focusable="true"
+                android:fontFamily="@font/inter_medium"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:minHeight="44dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/primary_dark"
+                android:textSize="14sp"
+                tools:text="Switching: Drink Water" />
+
+            <!-- Kartu habit yang sedang diedit -->
+            <LinearLayout
+                style="@style/Widget.HabitWell.DetailCard"
+                android:layout_marginTop="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <FrameLayout
+                        android:layout_width="60dp"
+                        android:layout_height="60dp">
+
+                        <ImageView
+                            android:id="@+id/ivHeroIcon"
+                            android:layout_width="56dp"
+                            android:layout_height="56dp"
+                            android:background="@drawable/bg_circle_white"
+                            android:backgroundTint="@color/mint"
+                            android:importantForAccessibility="no"
+                            android:scaleType="center"
+                            app:tint="@color/primary_dark"
+                            tools:src="@drawable/ic_habit_water" />
+
+                        <!-- Pensil kecil hanya hiasan sesuai desain -->
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="bottom|end"
+                            android:background="@drawable/bg_circle_white"
+                            android:backgroundTint="@color/primary_dark"
+                            android:importantForAccessibility="no"
+                            android:padding="6dp"
+                            android:src="@drawable/ic_edit"
+                            app:tint="@color/white" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvHeroName"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/epilogue_semibold"
+                        android:maxLines="2"
+                        android:textColor="@color/primary_dark"
+                        android:textSize="20sp"
+                        tools:text="Drink Water" />
+
+                    <TextView
+                        android:id="@+id/tvHeroStreak"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_pill_muted"
+                        android:backgroundTint="@color/amber"
+                        android:drawableStart="@drawable/ic_flame"
+                        android:drawablePadding="4dp"
+                        android:drawableTint="@color/amber_dark"
+                        android:fontFamily="@font/inter_semibold"
+                        android:gravity="center_vertical"
+                        android:minHeight="32dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="12dp"
+                        android:textColor="@color/amber_dark"
+                        android:textSize="14sp"
+                        tools:text="14d" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvHeroInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/inter_regular"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    tools:text="Active habit • 14d streak • Created 18 days ago" />
+            </LinearLayout>
+
+            <!-- Nama dan deskripsi -->
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+
+                <TextView
+                    style="@style/Widget.HabitWell.EditLabel"
+                    android:labelFor="@+id/etName"
+                    android:text="@string/edit_name_label" />
+
+                <EditText
+                    android:id="@+id/etName"
+                    style="@style/Widget.HabitWell.EditField"
+                    android:drawableEnd="@drawable/ic_edit"
+                    android:drawablePadding="8dp"
+                    android:hint="@string/add_name_hint"
+                    android:imeOptions="actionNext"
+                    android:inputType="textCapWords"
+                    android:maxLength="100"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tvNameError"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/inter_regular"
+                    android:text="@string/add_name_error"
+                    android:textColor="@color/error"
+                    android:textSize="12sp"
+                    android:visibility="gone" />
+
+                <TextView
+                    style="@style/Widget.HabitWell.EditLabel"
+                    android:layout_marginTop="16dp"
+                    android:labelFor="@+id/etDescription"
+                    android:text="@string/edit_description" />
+
+                <EditText
+                    android:id="@+id/etDescription"
+                    style="@style/Widget.HabitWell.EditField"
+                    android:gravity="top|start"
+                    android:hint="@string/add_why_hint"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:maxLength="300"
+                    android:minHeight="112dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- Ikon -->
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Widget.HabitWell.EditLabel"
+                            android:text="@string/edit_icon_title" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_regular"
+                            android:text="@string/edit_icon_hint"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/btnMoreIcons"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_time_pill"
+                        android:backgroundTint="@color/mint"
+                        android:clickable="true"
+                        android:drawableEnd="@drawable/ic_grid"
+                        android:drawablePadding="6dp"
+                        android:focusable="true"
+                        android:fontFamily="@font/inter_medium"
+                        android:gravity="center_vertical"
+                        android:minHeight="36dp"
+                        android:paddingStart="14dp"
+                        android:paddingEnd="14dp"
+                        android:text="@string/edit_more"
+                        android:textColor="@color/accent"
+                        android:textSize="14sp" />
+                </LinearLayout>
+
+                <!-- Pilihan ikon ditambahkan dari EditHabitActivity -->
+                <LinearLayout
+                    android:id="@+id/iconGrid"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:orientation="vertical" />
+            </LinearLayout>
+
+            <!-- Kategori -->
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Widget.HabitWell.EditLabel"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/add_category" />
+
+                    <TextView
+                        android:id="@+id/tvSelectedCategory"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_time_pill"
+                        android:fontFamily="@font/inter_medium"
+                        android:gravity="center_vertical"
+                        android:minHeight="28dp"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:textColor="@color/text_primary"
+                        android:textSize="12sp"
+                        tools:text="Selected: Health" />
+                </LinearLayout>
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipGroupCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:chipSpacingHorizontal="8dp"
+                    app:chipSpacingVertical="0dp"
+                    app:selectionRequired="true"
+                    app:singleSelection="true">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipHealth"
+                        style="@style/Widget.HabitWell.EditChip"
+                        android:text="@string/filter_health" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipFitness"
+                        style="@style/Widget.HabitWell.EditChip"
+                        android:text="@string/filter_fitness" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipProductivity"
+                        style="@style/Widget.HabitWell.EditChip"
+                        android:text="@string/filter_productivity" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipMindfulness"
+                        style="@style/Widget.HabitWell.EditChip"
+                        android:text="@string/filter_mindfulness" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipLifestyle"
+                        style="@style/Widget.HabitWell.EditChip"
+                        android:text="@string/filter_lifestyle" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipWellness"
+                        style="@style/Widget.HabitWell.EditChip"
+                        android:text="@string/filter_wellness" />
+                </com.google.android.material.chip.ChipGroup>
+            </LinearLayout>
+
+            <!-- Target dan frekuensi -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_form_card"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        style="@style/Widget.HabitWell.EditCaption"
+                        android:text="@string/edit_target" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <!-- Angka bisa diketik langsung -->
+                        <EditText
+                            android:id="@+id/etTarget"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@null"
+                            android:fontFamily="@font/epilogue_semibold"
+                            android:imeOptions="actionDone"
+                            android:importantForAutofill="no"
+                            android:inputType="number"
+                            android:maxLength="3"
+                            android:minWidth="28dp"
+                            android:minHeight="48dp"
+                            android:padding="0dp"
+                            android:textColor="@color/primary_dark"
+                            android:textSize="32sp"
+                            tools:ignore="LabelFor"
+                            tools:text="8" />
+
+                        <!-- Ketuk satuan untuk menggantinya -->
+                        <TextView
+                            android:id="@+id/tvUnit"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="4dp"
+                            android:layout_weight="1"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:drawableEnd="@drawable/ic_chevron_down"
+                            android:drawablePadding="4dp"
+                            android:ellipsize="end"
+                            android:focusable="true"
+                            android:fontFamily="@font/inter_regular"
+                            android:gravity="center_vertical"
+                            android:maxLines="1"
+                            android:minHeight="48dp"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp"
+                            tools:text="glasses" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <ImageButton
+                            android:id="@+id/btnTargetLess"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:background="@drawable/bg_circle_white"
+                            android:backgroundTint="@color/surface_variant"
+                            android:contentDescription="@string/add_target_less"
+                            android:scaleType="center"
+                            android:src="@drawable/ic_remove"
+                            app:tint="@color/text_primary" />
+
+                        <ImageButton
+                            android:id="@+id/btnTargetMore"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="8dp"
+                            android:background="@drawable/bg_circle_white"
+                            android:backgroundTint="@color/primary_dark"
+                            android:contentDescription="@string/add_target_more"
+                            android:scaleType="center"
+                            android:src="@drawable/ic_add"
+                            app:tint="@color/white" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_form_card"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        style="@style/Widget.HabitWell.EditCaption"
+                        android:text="@string/edit_frequency" />
+
+                    <TextView
+                        android:id="@+id/tvFrequency"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="@font/epilogue_semibold"
+                        android:textColor="@color/primary_dark"
+                        android:textSize="18sp"
+                        tools:text="Every Day" />
+
+                    <TextView
+                        android:id="@+id/tvDaysPerWeek"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:fontFamily="@font/inter_regular"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp"
+                        tools:text="7 days / week" />
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSelectAll"
+                        style="@style/Widget.HabitWell.PillButton"
+                        android:minHeight="40dp"
+                        android:paddingStart="8dp"
+                        android:paddingEnd="8dp"
+                        android:text="@string/edit_select_all"
+                        android:textColor="@color/primary_dark"
+                        app:backgroundTint="@color/surface_variant" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Jadwal mingguan -->
+            <LinearLayout
+                style="@style/Widget.HabitWell.DetailCard"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp">
+
+                    <TextView
+                        style="@style/Widget.HabitWell.EditLabel"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/edit_schedule" />
+
+                    <TextView
+                        android:id="@+id/tvActiveDays"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/inter_medium"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp"
+                        tools:text="7 of 7 active" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatCheckBox
+                        android:id="@+id/cbMon"
+                        style="@style/Widget.HabitWell.DayToggle"
+                        android:contentDescription="@string/day_mon"
+                        android:text="@string/day_mon_short" />
+
+                    <androidx.appcompat.widget.AppCompatCheckBox
+                        android:id="@+id/cbTue"
+                        style="@style/Widget.HabitWell.DayToggle"
+                        android:contentDescription="@string/day_tue"
+                        android:text="@string/day_tue_short" />
+
+                    <androidx.appcompat.widget.AppCompatCheckBox
+                        android:id="@+id/cbWed"
+                        style="@style/Widget.HabitWell.DayToggle"
+                        android:contentDescription="@string/day_wed"
+                        android:text="@string/day_wed_short" />
+
+                    <androidx.appcompat.widget.AppCompatCheckBox
+                        android:id="@+id/cbThu"
+                        style="@style/Widget.HabitWell.DayToggle"
+                        android:contentDescription="@string/day_thu"
+                        android:text="@string/day_thu_short" />
+
+                    <androidx.appcompat.widget.AppCompatCheckBox
+                        android:id="@+id/cbFri"
+                        style="@style/Widget.HabitWell.DayToggle"
+                        android:contentDescription="@string/day_fri"
+                        android:text="@string/day_fri_short" />
+
+                    <androidx.appcompat.widget.AppCompatCheckBox
+                        android:id="@+id/cbSat"
+                        style="@style/Widget.HabitWell.DayToggle"
+                        android:contentDescription="@string/day_sat"
+                        android:text="@string/day_sat_short" />
+
+                    <androidx.appcompat.widget.AppCompatCheckBox
+                        android:id="@+id/cbSun"
+                        style="@style/Widget.HabitWell.DayToggle"
+                        android:contentDescription="@string/day_sun"
+                        android:text="@string/day_sun_short" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Pengingat -->
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/bg_circle_white"
+                        android:backgroundTint="@color/surface_variant"
+                        android:importantForAccessibility="no"
+                        android:scaleType="center"
+                        android:src="@drawable/ic_bell_ring" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Widget.HabitWell.EditLabel"
+                            android:text="@string/edit_reminder" />
+
+                        <TextView
+                            android:id="@+id/tvReminderHint"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_regular"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp"
+                            tools:text="Gentle prompt during morning routine" />
+                    </LinearLayout>
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/switchReminder"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:contentDescription="@string/edit_reminder" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_card_muted"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="10dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:drawableStart="@drawable/ic_clock"
+                        android:drawablePadding="8dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:gravity="center_vertical"
+                        android:text="@string/edit_trigger"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/tvReminderTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_form_field"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:fontFamily="@font/epilogue_semibold"
+                        android:gravity="center"
+                        android:minHeight="44dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="@color/primary_dark"
+                        android:textSize="20sp"
+                        tools:text="08:30 AM" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:drawableEnd="@drawable/ic_volume"
+                    android:drawablePadding="8dp"
+                    android:fontFamily="@font/inter_regular"
+                    android:gravity="center_vertical"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:text="@string/edit_vibrate"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSave"
+                style="@style/Widget.HabitWell.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/edit_save_changes"
+                app:backgroundTint="@color/primary_dark"
+                app:icon="@drawable/ic_save_changes"
+                app:iconGravity="textStart"
+                app:iconSize="18dp"
+                app:iconTint="@color/white" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCancel"
+                style="@style/Widget.HabitWell.PillButton"
+                android:layout_marginTop="8dp"
+                android:text="@string/add_cancel"
+                android:textColor="@color/primary_dark"
+                app:backgroundTint="@color/surface_variant"
+                app:cornerRadius="16dp" />
+
+            <!-- Danger Area -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_danger"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_warning" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Widget.HabitWell.EditLabel"
+                            android:text="@string/edit_danger"
+                            android:textColor="@color/error" />
+
+                        <TextView
+                            android:id="@+id/tvDangerText"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/inter_regular"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp"
+                            tools:text="@string/edit_danger_plain" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnDelete"
+                    style="@style/Widget.HabitWell.PillButton"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/detail_delete"
+                    android:textColor="@color/error"
+                    app:backgroundTint="@color/surface"
+                    app:cornerRadius="12dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

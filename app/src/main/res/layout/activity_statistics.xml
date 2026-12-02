@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    tools:context=".StatisticsActivity">
+
+    <include layout="@layout/view_header" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/epilogue_bold"
+                android:text="@string/stats_title"
+                android:textColor="@color/primary_dark"
+                android:textSize="28sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/inter_regular"
+                android:text="@string/stats_subtitle"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView android:id="@+id/chipDay" style="@style/Widget.HabitWell.StatsPeriodChip" android:text="@string/stats_period_day" />
+                    <TextView android:id="@+id/chipWeek" style="@style/Widget.HabitWell.StatsPeriodChip" android:layout_marginStart="8dp" android:text="@string/stats_period_week" />
+                    <TextView android:id="@+id/chipMonth" style="@style/Widget.HabitWell.StatsPeriodChip" android:layout_marginStart="8dp" android:text="@string/stats_period_month" />
+                    <TextView android:id="@+id/chipYear" style="@style/Widget.HabitWell.StatsPeriodChip" android:layout_marginStart="8dp" android:text="@string/stats_period_year" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <TextView android:id="@+id/tvMonthLabel" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:fontFamily="@font/inter_semibold" android:textColor="@color/text_primary" android:textSize="14sp" tools:text="Oct 2024" />
+                    <TextView android:id="@+id/tvCompletionPercent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/epilogue_bold" android:textColor="@color/primary_dark" android:textSize="28sp" tools:text="85%" />
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="@font/inter_medium" android:text="@string/stats_completion" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progressCompletion"
+                    android:layout_width="match_parent"
+                    android:layout_height="8dp"
+                    android:layout_marginTop="10dp"
+                    app:indicatorColor="@color/primary"
+                    app:trackColor="@color/stats_ring_track"
+                    app:trackCornerRadius="4dp"
+                    app:trackThickness="8dp"
+                    tools:progress="85" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="6dp" android:background="@drawable/bg_form_card" android:orientation="vertical" android:padding="14dp">
+                    <ImageView android:layout_width="28dp" android:layout_height="28dp" android:background="@drawable/bg_circle_white" android:backgroundTint="@color/mint" android:importantForAccessibility="no" android:padding="5dp" android:src="@drawable/ic_check" app:tint="@color/primary_dark" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:fontFamily="@font/inter_medium" android:text="@string/stats_completed_habits" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <TextView android:id="@+id/tvCompletedHabits" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="@font/epilogue_bold" android:textColor="@color/primary_dark" android:textSize="24sp" tools:text="142" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:background="@drawable/bg_form_card" android:orientation="vertical" android:padding="14dp">
+                    <ImageView android:layout_width="28dp" android:layout_height="28dp" android:background="@drawable/bg_circle_white" android:backgroundTint="#FFF3E0" android:importantForAccessibility="no" android:padding="5dp" android:src="@drawable/ic_flame" app:tint="#FF9800" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:fontFamily="@font/inter_medium" android:text="@string/stats_current_streak" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <TextView android:id="@+id/tvCurrentStreak" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="@font/epilogue_bold" android:textColor="@color/primary_dark" android:textSize="24sp" tools:text="7 Days" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter_regular" android:text="@string/stats_keep_it_up" android:textColor="@color/accent" android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView android:layout_width="28dp" android:layout_height="28dp" android:background="@drawable/bg_circle_white" android:backgroundTint="#FFF8E1" android:importantForAccessibility="no" android:padding="5dp" android:src="@drawable/ic_trophy" app:tint="#E2C385" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:fontFamily="@font/inter_medium" android:text="@string/stats_best_streak" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/tvBestStreak" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:fontFamily="@font/epilogue_bold" android:textColor="@color/primary_dark" android:textSize="24sp" tools:text="21 Days" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+                <TextView style="@style/Widget.HabitWell.SectionTitle" android:text="@string/stats_weekly_activity" />
+                <TextView android:id="@+id/tvAvgPerDay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:fontFamily="@font/inter_regular" android:textColor="@color/text_secondary" android:textSize="12sp" tools:text="Avg 5.2 habits / day" />
+                <LinearLayout android:id="@+id/chartContainer" android:layout_width="match_parent" android:layout_height="160dp" android:layout_marginTop="12dp" android:gravity="bottom" android:orientation="horizontal" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <TextView style="@style/Widget.HabitWell.SectionTitle" android:layout_width="0dp" android:layout_weight="1" android:text="Calendar" />
+                    <TextView android:id="@+id/tvCalendarMonth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter_semibold" android:textColor="@color/primary" android:textSize="13sp" tools:text="Oct 2024" />
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:fontFamily="@font/inter_regular" android:text="@string/stats_click_date" android:textColor="@color/text_hint" android:textSize="11sp" />
+                <GridLayout android:id="@+id/calendarGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:columnCount="7" />
+                <TextView android:id="@+id/tvSelectedDateInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:fontFamily="@font/inter_medium" android:textColor="@color/text_secondary" android:textSize="12sp" android:visibility="gone" tools:text="5 habits completed" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+                <TextView style="@style/Widget.HabitWell.SectionTitle" android:text="@string/stats_by_category" />
+                <LinearLayout android:id="@+id/categoryContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+                <TextView style="@style/Widget.HabitWell.SectionTitle" android:text="@string/stats_monthly_rhythm" />
+                <TextView android:id="@+id/tvMonthlyRhythm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:fontFamily="@font/inter_regular" android:textColor="@color/text_secondary" android:textSize="13sp" tools:text="Oct adherence: 26 of 31 days" />
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progressMonthlyRhythm"
+                    android:layout_width="match_parent"
+                    android:layout_height="8dp"
+                    android:layout_marginTop="10dp"
+                    app:indicatorColor="@color/primary"
+                    app:trackColor="@color/stats_ring_track"
+                    app:trackCornerRadius="4dp"
+                    app:trackThickness="8dp" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Widget.HabitWell.DetailCard">
+                <TextView style="@style/Widget.HabitWell.SectionTitle" android:text="@string/stats_individual_habits" />
+                <LinearLayout android:id="@+id/individualContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/bg_form_card" android:backgroundTint="@color/stats_insight_bg" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/epilogue_semibold" android:text="@string/stats_mindful_insight" android:textColor="@color/primary_dark" android:textSize="16sp" />
+                <TextView android:id="@+id/tvInsight" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:fontFamily="@font/inter_regular" android:textColor="@color/text_secondary" android:textSize="13sp" tools:text="Your consistency..." />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/view_bottom_nav" />
+</LinearLayout>

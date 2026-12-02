@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="habits_subtitle">Manage your daily routines.</string>
+    <string name="habits_streak">%1$d Day Streak</string>
+    <string name="rhythm_title">Today\'s Rhythm</string>
+    <string name="rhythm_count">%1$d of %2$d Completed</string>
+    <string name="search_hint">Search your habits...</string>
+
+    <!-- Filter kategori -->
+    <string name="filter_all">All</string>
+    <string name="filter_health">Health</string>
+    <string name="filter_fitness">Fitness</string>
+    <string name="filter_productivity">Productivity</string>
+    <string name="filter_mindfulness">Mindfulness</string>
+    <string name="filter_wellness">Wellness</string>
+    <string name="filter_lifestyle">Lifestyle</string>
+    <string name="filter_title">Filter Habits</string>
+    <string name="filter_status">Status</string>
+    <string name="filter_category">Category</string>
+    <string name="filter_completed">Completed</string>
+    <string name="filter_incomplete">Not Completed</string>
+    <string name="filter_apply">Apply</string>
+    <string name="filter_reset">Reset</string>
+
+    <!-- Kartu kebiasaan -->
+    <string name="habit_target_daily">%1$d %2$s daily</string>
+    <string name="habit_bedtime">Bedtime %1$s</string>
+    <string name="habit_amount_percent">%1$d/%2$d %3$s (%4$d%%)</string>
+    <string name="habit_amount_completed">%1$d/%2$d %3$s completed</string>
+    <string name="habit_edit">Edit %1$s</string>
+    <string name="habits_not_found">No habits found.</string>
+    <string name="habits_empty_title">No habits yet</string>
+    <string name="habits_empty_desc">Start building your routine by creating your first habit.</string>
+
+    <!-- Sementara -->
+    <string name="soon_edit_habit">Edit Habit dibuat pada Tahap 9</string>
+</resources>

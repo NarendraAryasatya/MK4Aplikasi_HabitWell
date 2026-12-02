@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="habit_track">#FFE6E9E2</color>
+
+    <!-- Warna kartu per kategori -->
+    <color name="category_green_pill">#FFD6F5DE</color>
+    <color name="category_soft_circle">#FFDEF5E7</color>
+    <color name="category_soft_pill">#FFD8F4E2</color>
+    <color name="category_amber_circle">#FFFFF2D8</color>
+    <color name="category_amber_pill">#FFFFEBC4</color>
+</resources>

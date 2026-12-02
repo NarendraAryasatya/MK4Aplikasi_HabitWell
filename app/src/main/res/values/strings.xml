@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HabitWell</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_badge">MINDFUL CADENCE</string>
+    <string name="splash_tagline">Small Habits, Better Living</string>
+    <string name="splash_next">Next</string>
+    <string name="splash_hint">Tap Next to begin your journey</string>
+    <string name="splash_version">VERSION 1.0.0</string>
+
+    <!-- Login -->
+    <string name="login_brand">HABITWELL</string>
+    <string name="login_title">Welcome Back!</string>
+    <string name="login_subtitle">Continue your healthy journey.</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_email_hint">Enter your email</string>
+    <string name="login_password_hint">Enter your password</string>
+    <string name="login_remember">Remember Me</string>
+    <string name="login_forgot">Forgot Password?</string>
+    <string name="login_button">Login</string>
+    <string name="login_no_account">Don\'t have an account?</string>
+    <string name="login_sign_up">Sign Up</string>
+
+    <!-- Register -->
+    <string name="register_back">Back</string>
+    <string name="register_step"><font color="#39684A">●</font>  Step 1 of 2</string>
+    <string name="register_join">Join 45,000+ mindful builders</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Start building better habits today.</string>
+    <string name="register_promo_title">Your daily streak starts today</string>
+    <string name="register_promo_desc" formatted="false">Gentle prompts • Zero spam • 100% private</string>
+    <string name="register_name_label">Full Name</string>
+    <string name="register_name_hint">Enter your full name</string>
+    <string name="register_email_label">Email Address</string>
+    <string name="register_email_hint">Enter your email address</string>
+    <string name="register_password_hint">Create a password</string>
+    <string name="register_confirm_label">Confirm Password</string>
+    <string name="register_confirm_hint">Confirm your password</string>
+    <string name="register_terms">I agree to the <b><u><font color="#184430">Terms of Service</font></u></b> and <b><u><font color="#184430">Privacy Policy</font></u></b>.</string>
+    <string name="register_button">Create Account</string>
+    <string name="register_peace">PEACE OF MIND GUARANTEED</string>
+    <string name="register_have_account">Already have an account?</string>
+
+    <!-- Dipakai Login dan Register -->
+    <string name="password_label">Password</string>
+
+    <!-- Kekuatan password -->
+    <string name="strength_level_empty">Empty</string>
+    <string name="strength_level_weak">Weak</string>
+    <string name="strength_level_fair">Fair</string>
+    <string name="strength_level_good">Good</string>
+    <string name="strength_level_strong">Strong</string>
+
+    <!-- Pesan kesalahan -->
+    <string name="error_name_empty">Please enter your full name</string>
+    <string name="error_email_empty">Please enter your email</string>
+    <string name="error_email_invalid">Please enter a valid email address</string>
+    <string name="error_password_empty">Please enter your password</string>
+    <string name="error_password_short">Password must be at least 8 characters</string>
+    <string name="error_confirm_empty">Please confirm your password</string>
+    <string name="error_confirm_mismatch">Passwords do not match</string>
+    <string name="error_terms">Please accept the Terms of Service and Privacy Policy</string>
+    <string name="error_login_invalid">Email or password is incorrect</string>
+    <string name="error_account_not_found">Account not found. Please create an account first.</string>
+    <string name="error_email_exists">An account with this email already exists</string>
+
+    <!-- Home (sementara, diganti pada Tahap 4) -->
+    <string name="home_placeholder">Halaman Home dibuat pada Tahap 4\n\nMasuk sebagai: %1$s</string>
+</resources>

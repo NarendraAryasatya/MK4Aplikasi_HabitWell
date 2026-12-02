@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Judul setiap bagian formulir -->
+    <style name="Widget.HabitWell.FormLabel" parent="Widget.HabitWell.InputLabel">
+        <item name="android:layout_marginTop">20dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <!-- Kotak isian putih -->
+    <style name="Widget.HabitWell.FormField" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_form_field</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:importantForAutofill">no</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+
+    <!-- Teks pilihan kategori -->
+    <style name="TextAppearance.HabitWell.CategoryChip" parent="TextAppearance.HabitWell.Chip">
+        <item name="android:textColor">@color/form_chip_content</item>
+    </style>
+
+    <!-- Pilihan kategori -->
+    <style name="Widget.HabitWell.CategoryChip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">@style/TextAppearance.HabitWell.CategoryChip</item>
+        <item name="android:textColor">@color/form_chip_content</item>
+        <item name="chipBackgroundColor">@color/form_chip_background</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipIconVisible">true</item>
+        <item name="chipIconSize">14dp</item>
+        <item name="chipIconTint">@color/form_chip_content</item>
+        <item name="checkedIconVisible">true</item>
+        <item name="checkedIcon">@drawable/ic_chip_check</item>
+        <item name="checkedIconTint">@color/white</item>
+        <item name="iconStartPadding">6dp</item>
+        <item name="chipMinTouchTargetSize">40dp</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.HabitWell.Circle</item>
+    </style>
+
+    <!-- Pilihan frekuensi -->
+    <style name="Widget.HabitWell.Segment" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/bg_segment_item</item>
+        <item name="android:button">@null</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/segment_text</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Tombol hari untuk frekuensi Custom -->
+    <style name="Widget.HabitWell.DayToggle" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">2dp</item>
+        <item name="android:layout_marginEnd">2dp</item>
+        <item name="android:background">@drawable/bg_day_toggle</item>
+        <item name="android:button">@null</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/day_text</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+</resources>

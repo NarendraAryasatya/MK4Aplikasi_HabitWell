@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sapaan -->
+    <string name="greeting_morning">Good Morning, %1$s! 🌿</string>
+    <string name="greeting_afternoon">Good Afternoon, %1$s! 🌿</string>
+    <string name="greeting_evening">Good Evening, %1$s! 🌿</string>
+    <string name="greeting_no_name">there</string>
+    <string name="home_subtitle">Let\'s make today count.</string>
+
+    <!-- Kartu progres -->
+    <string name="progress_label">DAILY GOAL</string>
+    <string name="progress_title">Today\'s Progress</string>
+    <string name="progress_count">%1$d of %2$d habits completed</string>
+    <string name="progress_done">DONE</string>
+    <string name="progress_empty">Add your first habit to begin.</string>
+    <string name="progress_zero">Let\'s get started!</string>
+    <string name="progress_start">Good start! Keep up the momentum.</string>
+    <string name="progress_almost">Almost there! Keep up the momentum.</string>
+    <string name="progress_complete">All done! Amazing work today.</string>
+    <string name="percent_value">%1$d%%</string>
+
+    <!-- Kartu streak -->
+    <string name="streak_title_one">1 Day Streak!</string>
+    <string name="streak_title">%1$d Days Streak!</string>
+    <string name="streak_best_one">Your personal best is 1 day</string>
+    <string name="streak_best">Your personal best is %1$d days</string>
+    <string name="streak_on_fire">ON FIRE</string>
+
+    <!-- Kartu pencapaian -->
+    <string name="achievements_label">ACHIEVEMENTS</string>
+    <string name="achievements_count">%1$d of %2$d Badges Unlocked</string>
+    <string name="achievements_next">Next:</string>
+    <string name="achievements_days">%1$d/%2$d days</string>
+
+    <!-- Daftar kebiasaan -->
+    <string name="today_habits">Today\'s Habits</string>
+    <string name="today_habits_count">%1$d/%2$d</string>
+    <string name="view_all">View All</string>
+    <string name="today_habits_empty">No habits for today.</string>
+    <string name="habit_progress_logged">%1$d of %2$d %3$s logged</string>
+    <string name="habit_progress_completed">%1$d %2$s completed</string>
+    <string name="habit_target">Target: %1$d %2$s</string>
+    <string name="habit_completed">Completed</string>
+    <string name="habit_check">Mark %1$s as completed</string>
+    <string name="habit_uncheck">Mark %1$s as not completed</string>
+    <string name="habit_add">Add New Habit</string>
+
+    <!-- Kutipan dan tips -->
+    <string name="quote_label">MINDFUL REFLECTION</string>
+    <string name="quote_text">“Small steps every day lead to big changes.”</string>
+    <string name="quote_author">— James Clear</string>
+    <string name="tip_title">Daily Wellness Tip</string>
+    <string name="tip_text">Hydrate before your morning caffeine to naturally kickstart metabolic energy flow.</string>
+
+    <!-- Sementara -->
+    <string name="soon_add_habit">Add New Habit dibuat pada Tahap 7</string>
+    <string name="soon_habit_detail">Habit Detail dibuat pada Tahap 8</string>
+</resources>

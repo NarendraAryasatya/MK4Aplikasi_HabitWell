@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Satu tombol menu bawah -->
+    <style name="Widget.HabitWell.NavItem" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+    </style>
+
+    <!-- Wadah ikon beserta latar hijau muda -->
+    <style name="Widget.HabitWell.NavIconBox" parent="">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">32dp</item>
+        <item name="android:background">@drawable/bg_nav_pill</item>
+    </style>
+
+    <style name="Widget.HabitWell.NavIcon" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <!-- Ukuran tulisan memakai dp agar 5 menu selalu muat di layar -->
+    <style name="Widget.HabitWell.NavLabel" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/nav_item</item>
+        <item name="android:textSize">11dp</item>
+    </style>
+
+    <!-- Ikon di header -->
+    <style name="Widget.HabitWell.HeaderIcon" parent="">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:scaleType">center</item>
+    </style>
+</resources>

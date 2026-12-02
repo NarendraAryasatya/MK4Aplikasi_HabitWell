@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminders_title">Reminders</string>
+    <string name="reminders_subtitle">Never forget your healthy habits.</string>
+    <string name="reminders_active">%1$d of %2$d Alarms Active</string>
+    <string name="reminders_next">Next prompt: %1$s</string>
+    <string name="reminders_scheduled">SCHEDULED ALARMS</string>
+    <string name="reminder_every_day">Every day</string>
+    <string name="reminder_off">Off</string>
+    <string name="reminder_on">On</string>
+    <string name="reminder_edit">Edit</string>
+    <string name="reminder_save">Save</string>
+</resources>

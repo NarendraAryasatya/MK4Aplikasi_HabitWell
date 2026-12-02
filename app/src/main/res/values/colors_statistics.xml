@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="stats_chip_selected">#FF315C46</color>
+    <color name="stats_ring">#FF315C46</color>
+    <color name="stats_ring_track">#FFE6E9E2</color>
+    <color name="stats_bar">#FF315C46</color>
+    <color name="stats_bar_light">#FFD8F4E2</color>
+    <color name="stats_calendar_done">#FF315C46</color>
+    <color name="stats_calendar_partial">#FFD8F4E2</color>
+    <color name="stats_calendar_missed">#FFF2F5EE</color>
+    <color name="stats_insight_bg">#FFEFF6F0</color>
+</resources>

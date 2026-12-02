@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg_bottom">#FFEDF3E8</color>
+    <color name="splash_glow_top">#FFE2F5E4</color>
+    <color name="splash_glow_top_end">#00E2F5E4</color>
+    <color name="splash_glow_bottom">#FFDFF0E0</color>
+    <color name="splash_glow_bottom_end">#00DFF0E0</color>
+    <color name="splash_badge_fill">#1C315C46</color>
+    <color name="splash_badge_stroke">#FFB9CCBE</color>
+    <color name="logo_inner">#FFE9EEEC</color>
+</resources>

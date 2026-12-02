@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Menu bawah -->
+    <string name="nav_home">Home</string>
+    <string name="nav_habits">My Habits</string>
+    <string name="nav_statistics">Statistics</string>
+    <string name="nav_achievements">Achievements</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Judul header -->
+    <string name="title_profile">My Profile</string>
+
+    <!-- Keterangan ikon header -->
+    <string name="header_search">Search</string>
+    <string name="header_filter">Filter</string>
+
+    <!-- Isi sementara, diganti pada tahap berikutnya -->
+    <string name="placeholder_home">Isi Home dibuat pada Tahap 5\n\nMasuk sebagai: %1$s</string>
+    <string name="placeholder_habits">Isi My Habits dibuat pada Tahap 6</string>
+    <string name="placeholder_statistics">Isi Statistics dibuat pada Tahap 10</string>
+    <string name="placeholder_achievements">Isi Achievements dibuat pada Tahap 11</string>
+    <string name="placeholder_profile">Isi Profile dibuat pada Tahap 13</string>
+</resources>

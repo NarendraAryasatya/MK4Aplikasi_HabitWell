@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Warna dasar -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/splash_bg_bottom"
+                android:startColor="@color/background" />
+        </shape>
+    </item>
+
+    <!-- Cahaya hijau kanan atas -->
+    <item
+        android:width="320dp"
+        android:height="320dp"
+        android:gravity="top|right">
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="1.0"
+                android:centerY="0.0"
+                android:endColor="@color/splash_glow_top_end"
+                android:gradientRadius="280dp"
+                android:startColor="@color/splash_glow_top"
+                android:type="radial" />
+        </shape>
+    </item>
+
+    <!-- Cahaya hijau kiri bawah -->
+    <item
+        android:width="320dp"
+        android:height="420dp"
+        android:gravity="bottom|left">
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.0"
+                android:centerY="1.0"
+                android:endColor="@color/splash_glow_bottom_end"
+                android:gradientRadius="300dp"
+                android:startColor="@color/splash_glow_bottom"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

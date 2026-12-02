@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Satu pilihan ikon pada halaman Add New Habit -->
+<ImageButton xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="52dp"
+    android:layout_height="52dp"
+    android:background="@drawable/bg_icon_choice"
+    android:scaleType="center"
+    app:tint="@color/icon_choice_tint"
+    tools:contentDescription="@string/icon_water"
+    tools:src="@drawable/ic_habit_water" />

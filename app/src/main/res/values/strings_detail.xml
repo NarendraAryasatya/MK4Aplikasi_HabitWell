@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Header -->
+    <string name="detail_title">Habit Details</string>
+    <string name="detail_back">Back</string>
+    <string name="detail_share">Share</string>
+    <string name="detail_more">More options</string>
+
+    <!-- Banner dan progres -->
+    <string name="detail_routine">%1$s Routine</string>
+    <string name="detail_routine_water">Hydration Routine</string>
+    <string name="detail_flow">Optimal Flow</string>
+    <string name="detail_photo">Water on a table</string>
+    <string name="detail_category_health">Health &amp; Vitality</string>
+    <string name="detail_goal">Daily Goal: %1$d %2$s</string>
+    <string name="detail_target">/ %1$d</string>
+    <string name="detail_logged">%1$s Logged</string>
+    <string name="detail_remaining">%1$d %2$s remaining</string>
+    <string name="detail_reached">Goal reached today</string>
+    <string name="detail_percent">%1$s%%</string>
+    <string name="detail_minus">-1 %1$s</string>
+    <string name="detail_plus">+1 %1$s</string>
+
+    <!-- Streak and Records -->
+    <string name="detail_momentum">Momentum</string>
+    <string name="detail_records">Streak &amp; Records</string>
+    <string name="detail_top" formatted="false">Top 10%</string>
+    <string name="detail_days_active">Days Active</string>
+    <string name="detail_best">Best Streak</string>
+    <string name="detail_month">This Month</string>
+
+    <!-- Weekly Rhythm -->
+    <string name="week_title">Weekly Rhythm</string>
+    <string name="week_met">%1$d/%2$d Days Met</string>
+    <string name="week_range">%1$s - %2$s</string>
+    <string name="week_dash">–</string>
+
+    <!-- Activity Logs -->
+    <string name="logs_title">Activity Logs</string>
+    <string name="logs_see_all">See All</string>
+    <string name="logs_empty">No activity yet.</string>
+    <string name="logs_close">Close</string>
+    <string name="log_title">Logged %1$d %2$s</string>
+    <string name="log_time">%1$s, %2$s</string>
+    <string name="log_today">Today</string>
+    <string name="log_yesterday">Yesterday</string>
+    <string name="log_ml">+%1$d ml</string>
+    <string name="log_amount">+%1$d %2$s</string>
+
+    <!-- Edit, hapus, dan bagikan -->
+    <string name="detail_edit">Edit Habit</string>
+    <string name="detail_delete">Delete Habit</string>
+    <string name="delete_title">Delete habit?</string>
+    <string name="delete_message">\"%1$s\" and all of its logs will be permanently deleted.</string>
+    <string name="delete_confirm">Delete</string>
+    <string name="delete_cancel">Cancel</string>
+    <string name="delete_done">Habit deleted</string>
+    <string name="share_title">Share habit</string>
+    <string name="share_text">%1$s (%2$s)\nDaily goal: %3$d %4$s\nToday: %5$d/%3$d %4$s\nCurrent streak: %6$d days\nBest streak: %7$d days\n\nShared from HabitWell</string>
+</resources>

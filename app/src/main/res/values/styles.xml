@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Judul besar, contoh: "Create Account" -->
+    <style name="TextAppearance.HabitWell.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/epilogue_bold</item>
+        <item name="android:fontFamily">@font/epilogue_bold</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/primary_dark</item>
+    </style>
+
+    <!-- Judul halaman dan bagian, contoh: "Today's Habits" -->
+    <style name="TextAppearance.HabitWell.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/epilogue_semibold</item>
+        <item name="android:fontFamily">@font/epilogue_semibold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/primary_dark</item>
+    </style>
+
+    <!-- Teks isi -->
+    <style name="TextAppearance.HabitWell.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <!-- Teks input -->
+    <style name="TextAppearance.HabitWell.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+    </style>
+
+    <!-- Teks tombol -->
+    <style name="TextAppearance.HabitWell.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Tombol utama -->
+    <style name="Widget.HabitWell.Button" parent="Widget.Material3.Button">
+        <item name="android:textAppearance">@style/TextAppearance.HabitWell.LabelLarge</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <!-- Kartu putih -->
+    <style name="Widget.HabitWell.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">1dp</item>
+    </style>
+</resources>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Satu kartu kebiasaan di halaman My Habits -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.HabitWell.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="10dp"
+        android:paddingBottom="16dp">
+
+        <ImageView
+            android:id="@+id/ivHabitIcon"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_circle_white"
+            android:importantForAccessibility="no"
+            android:scaleType="center"
+            tools:src="@drawable/ic_habit_water" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- ChipGroup dipakai agar label turun baris jika tidak muat -->
+            <com.google.android.material.chip.ChipGroup
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="6dp"
+                app:chipSpacingVertical="4dp">
+
+                <TextView
+                    android:id="@+id/tvHabitCategory"
+                    style="@style/Widget.HabitWell.Tag"
+                    android:background="@drawable/bg_chip_mint"
+                    tools:text="Health" />
+
+                <TextView
+                    android:id="@+id/tvHabitTarget"
+                    style="@style/Widget.HabitWell.Tag"
+                    android:background="@drawable/bg_chip_target"
+                    android:textColor="@color/text_secondary"
+                    tools:text="8 Glasses daily" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <TextView
+                android:id="@+id/tvHabitName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/epilogue_semibold"
+                android:textColor="@color/text_primary"
+                android:textSize="18sp"
+                tools:text="Drink Water" />
+
+            <TextView
+                android:id="@+id/tvHabitDetail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="@font/inter_regular"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp"
+                tools:text="5/8 Glasses (63%)" />
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/progressHabit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:max="100"
+                app:indicatorColor="@color/primary"
+                app:indicatorTrackGapSize="0dp"
+                app:trackColor="@color/habit_track"
+                app:trackCornerRadius="3dp"
+                app:trackStopIndicatorSize="0dp"
+                app:trackThickness="6dp" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnHabitEdit"
+            android:layout_width="36dp"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:scaleType="center"
+            android:src="@drawable/ic_edit"
+            tools:contentDescription="@string/habit_edit" />
+
+        <ImageButton
+            android:id="@+id/btnHabitCheck"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_habit_check_small"
+            android:scaleType="center"
+            tools:contentDescription="@string/habit_completed" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

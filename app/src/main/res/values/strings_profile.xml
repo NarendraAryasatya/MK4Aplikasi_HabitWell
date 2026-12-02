@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_save_changes">Save Changes</string>
+    <string name="profile_saved">Profile updated successfully</string>
+    <string name="profile_habits_done">Habits Done</string>
+    <string name="profile_active_streak">Active Streak</string>
+    <string name="profile_badges_won">Badges Won</string>
+    <string name="profile_account_settings">ACCOUNT &amp; APP SETTINGS</string>
+    <string name="profile_wellness_data">WELLNESS &amp; DATA</string>
+    <string name="profile_support">SUPPORT &amp; ABOUT</string>
+    <string name="profile_account_info">Account Information</string>
+    <string name="profile_account_info_desc">Personal info, email &amp; password</string>
+    <string name="profile_notifications">Notification Settings</string>
+    <string name="profile_notifications_desc">Reminders, chime sound &amp; push alerts</string>
+    <string name="profile_appearance">Appearance &amp; Theme</string>
+    <string name="profile_appearance_desc">Theme mode: Serene Green</string>
+    <string name="profile_backup">Habit Backup &amp; Sync</string>
+    <string name="profile_backup_desc">Last synced: local device</string>
+    <string name="profile_export">Export Habit Data</string>
+    <string name="profile_export_desc">Download as CSV or JSON report</string>
+    <string name="profile_help">Help &amp; Support</string>
+    <string name="profile_help_desc">FAQs, tips &amp; reach a wellness coach</string>
+    <string name="profile_about">About HabitWell</string>
+    <string name="profile_about_desc">Version 1.0.0 • Privacy Policy</string>
+    <string name="profile_logout">Log Out</string>
+    <string name="profile_active_count">%1$d Active</string>
+    <string name="profile_coming_soon">Coming soon</string>
+    <string name="edit_profile_old_password">Current Password</string>
+    <string name="edit_profile_new_password">New Password</string>
+    <string name="error_old_password">Current password is incorrect</string>
+</resources>

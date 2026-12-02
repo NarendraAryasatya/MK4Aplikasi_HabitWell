@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna utama -->
+    <color name="primary_dark">#FF184430</color>
+    <color name="primary">#FF315C46</color>
+    <color name="accent">#FF39684A</color>
+    <color name="mint">#FFBBEFC9</color>
+
+    <!-- Latar dan permukaan -->
+    <color name="background">#FFF7FAF3</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_muted">#FFF2F5EE</color>
+    <color name="surface_variant">#FFECEFE8</color>
+
+    <!-- Teks dan garis -->
+    <color name="text_primary">#FF191D19</color>
+    <color name="text_secondary">#FF414943</color>
+    <color name="text_hint">#FF717973</color>
+    <color name="outline">#FFC1C8C1</color>
+
+    <!-- Streak -->
+    <color name="amber">#FFFFDF9E</color>
+    <color name="amber_dark">#FF4D3907</color>
+
+    <!-- Hapus dan Log Out -->
+    <color name="error">#FFBA1A1A</color>
+    <color name="error_container">#FFFFDAD6</color>
+</resources>

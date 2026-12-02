@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Latar bagian Danger Area (merah muda tipis) -->
+    <color name="danger_bg">#66FFDAD6</color>
+</resources>

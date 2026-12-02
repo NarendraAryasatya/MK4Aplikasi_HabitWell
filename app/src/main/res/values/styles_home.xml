@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tulisan "View All >" -->
+    <style name="Widget.HabitWell.ViewAll" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:drawableEnd">@drawable/ic_chevron_right</item>
+        <item name="android:drawablePadding">4dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:text">@string/view_all</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <!-- Gambar bersudut 12dp -->
+    <style name="ShapeAppearance.HabitWell.Rounded12" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>

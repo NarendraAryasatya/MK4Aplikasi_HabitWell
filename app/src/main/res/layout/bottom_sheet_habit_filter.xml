@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/bg_sheet_handle" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/epilogue_semibold"
+        android:text="@string/filter_title"
+        android:textColor="@color/primary_dark"
+        android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/inter_semibold"
+        android:text="@string/filter_status"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroupStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:singleSelection="true"
+        app:selectionRequired="true">
+
+        <com.google.android.material.chip.Chip android:id="@+id/chipStatusAll" style="@style/Widget.HabitWell.FilterChip" android:text="@string/filter_all" />
+        <com.google.android.material.chip.Chip android:id="@+id/chipStatusDone" style="@style/Widget.HabitWell.FilterChip" android:text="@string/filter_completed" />
+        <com.google.android.material.chip.Chip android:id="@+id/chipStatusTodo" style="@style/Widget.HabitWell.FilterChip" android:text="@string/filter_incomplete" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:fontFamily="@font/inter_semibold"
+        android:text="@string/filter_category"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroupFilterCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:singleSelection="true"
+        app:selectionRequired="true">
+
+        <com.google.android.material.chip.Chip android:id="@+id/filterCatAll" style="@style/Widget.HabitWell.FilterChip" android:text="@string/filter_all" />
+        <com.google.android.material.chip.Chip android:id="@+id/filterCatHealth" style="@style/Widget.HabitWell.FilterChip" android:text="@string/filter_health" />
+        <com.google.android.material.chip.Chip android:id="@+id/filterCatFitness" style="@style/Widget.HabitWell.FilterChip" android:text="@string/filter_fitness" />
+        <com.google.android.material.chip.Chip android:id="@+id/filterCatProductivity" style="@style/Widget.HabitWell.FilterChip" android:text="@string/filter_productivity" />
+        <com.google.android.material.chip.Chip android:id="@+id/filterCatMindfulness" style="@style/Widget.HabitWell.FilterChip" android:text="@string/filter_mindfulness" />
+        <com.google.android.material.chip.Chip android:id="@+id/filterCatWellness" style="@style/Widget.HabitWell.FilterChip" android:text="@string/filter_wellness" />
+        <com.google.android.material.chip.Chip android:id="@+id/filterCatLifestyle" style="@style/Widget.HabitWell.FilterChip" android:text="@string/filter_lifestyle" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResetFilter"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:text="@string/filter_reset"
+            android:textAllCaps="false" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnApplyFilter"
+            style="@style/Widget.HabitWell.Button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/filter_apply"
+            android:textAllCaps="false" />
+    </LinearLayout>
+</LinearLayout>

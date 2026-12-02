@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Your Progress</string>
+    <string name="stats_subtitle">Track your healthy journey.</string>
+    <string name="stats_period_day">Day</string>
+    <string name="stats_period_week">Week</string>
+    <string name="stats_period_month">Month</string>
+    <string name="stats_period_year">Year</string>
+    <string name="stats_completion">Completion</string>
+    <string name="stats_completion_vs_last">+4.2% vs last mo</string>
+    <string name="stats_completed_habits">Completed habits</string>
+    <string name="stats_completed_habits_sub">on time</string>
+    <string name="stats_current_streak">Current Streak</string>
+    <string name="stats_days">Days</string>
+    <string name="stats_keep_it_up">Keep it up today!</string>
+    <string name="stats_best_streak">Best Streak</string>
+    <string name="stats_weekly_activity">Weekly Activity</string>
+    <string name="stats_avg_per_day">Avg %1$s habits / day</string>
+    <string name="stats_interactive">Interactive</string>
+    <string name="stats_click_date">Click any date to see logged habits</string>
+    <string name="stats_clear">Clear</string>
+    <string name="stats_by_category">By Category</string>
+    <string name="stats_active_pillars">%1$d Active Pillars</string>
+    <string name="stats_monthly_rhythm">Monthly Rhythm</string>
+    <string name="stats_month_adherence">Oct adherence: %1$d of %2$d days</string>
+    <string name="stats_individual_habits">Individual Habits</string>
+    <string name="stats_view_all">View All</string>
+    <string name="stats_mindful_insight">Mindful Insight</string>
+    <string name="stats_insight_text">Your consistency in &lt;b&gt;%1$s&lt;/b&gt; has improved by 12%% this week. Try finishing all morning tasks before 9 AM to keep the momentum.</string>
+    <string name="stats_sheet_title">Metric Breakdown</string>
+    <string name="stats_sheet_close">Close</string>
+    <string name="stats_metric_type">Metric Type</string>
+    <string name="stats_metric_value">Value</string>
+    <string name="stats_metric_progress">Progress</string>
+    <string name="stats_no_logs">No logs for this date</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kartu putih dengan semburat hijau di kanan atas -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:centerX="0.9"
+        android:centerY="0.15"
+        android:endColor="@color/surface"
+        android:gradientRadius="200dp"
+        android:startColor="@color/progress_glow"
+        android:type="radial" />
+    <corners android:radius="24dp" />
+</shape>

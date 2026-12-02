@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Satu pilihan ikon pada halaman Edit Habit -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="0dp"
+    android:layout_height="64dp"
+    android:layout_marginStart="3dp"
+    android:layout_marginEnd="3dp"
+    android:layout_weight="1"
+    android:background="@drawable/bg_edit_icon"
+    android:clickable="true"
+    android:drawablePadding="4dp"
+    android:drawableTint="@color/edit_icon_content"
+    android:focusable="true"
+    android:fontFamily="@font/inter_medium"
+    android:gravity="center"
+    android:maxLines="1"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:textColor="@color/edit_icon_content"
+    android:textSize="11sp"
+    tools:drawableTop="@drawable/ic_habit_water"
+    tools:text="Water" />

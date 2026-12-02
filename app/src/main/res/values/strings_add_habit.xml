@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_title">Add New Habit</string>
+    <string name="add_save">Save</string>
+    <string name="add_close">Close</string>
+    <string name="add_banner_title">Small acts, deep roots</string>
+    <string name="add_banner_text">Consistency starts with just one mindful choice today.</string>
+
+    <!-- Nama dan deskripsi -->
+    <string name="add_name_label">Habit Name *</string>
+    <string name="add_name_hint">e.g. Morning Meditation</string>
+    <string name="add_name_error">Please enter a habit name.</string>
+    <string name="add_why_label">Description</string>
+    <string name="add_why_hint">Add a description (optional)</string>
+
+    <!-- Kategori dan ikon -->
+    <string name="add_category">Category</string>
+    <string name="add_icon">Select Icon</string>
+    <string name="add_more_icons">More Icons</string>
+    <string name="icon_water">Water</string>
+    <string name="icon_fitness">Fitness</string>
+    <string name="icon_meditation">Mind</string>
+    <string name="icon_book">Reading</string>
+    <string name="icon_sleep">Sleep</string>
+    <string name="icon_apple">Apple</string>
+    <string name="icon_beverage">Beverage</string>
+    <string name="icon_run">Run</string>
+    <string name="icon_nutrition">Nutrition</string>
+
+    <!-- Target dan satuan -->
+    <string name="add_target">Daily Target</string>
+    <string name="add_target_less">Decrease target</string>
+    <string name="add_target_more">Increase target</string>
+    <string name="add_target_error">Daily target must be at least 1.</string>
+    <string name="add_unit">Unit</string>
+    <string name="unit_minutes">Minutes</string>
+    <string name="unit_hours">Hours</string>
+    <string name="unit_glasses">Glasses</string>
+    <string name="unit_pages">Pages</string>
+    <string name="unit_times">Times</string>
+    <string name="unit_night">Night</string>
+
+    <!-- Frekuensi -->
+    <string name="add_frequency">Frequency</string>
+    <string name="frequency_every_day">Every Day</string>
+    <string name="frequency_weekdays">Weekdays</string>
+    <string name="frequency_custom">Custom</string>
+    <string name="add_days_error">Choose at least one day.</string>
+    <string name="day_mon_short">M</string>
+    <string name="day_tue_short">T</string>
+    <string name="day_wed_short">W</string>
+    <string name="day_thu_short">T</string>
+    <string name="day_fri_short">F</string>
+    <string name="day_sat_short">S</string>
+    <string name="day_sun_short">S</string>
+    <string name="day_mon">Monday</string>
+    <string name="day_tue">Tuesday</string>
+    <string name="day_wed">Wednesday</string>
+    <string name="day_thu">Thursday</string>
+    <string name="day_fri">Friday</string>
+    <string name="day_sat">Saturday</string>
+    <string name="day_sun">Sunday</string>
+
+    <!-- Pengingat -->
+    <string name="reminder_daily">Daily Reminder</string>
+    <string name="reminder_hint">Gentle nudge at sunrise</string>
+    <string name="reminder_time">Reminder Time</string>
+
+    <!-- Tombol dan pesan -->
+    <string name="add_save_habit">Save Habit</string>
+    <string name="add_cancel">Cancel</string>
+    <string name="add_saved">Habit saved</string>
+    <string name="add_saved_other_day">Habit saved. It appears on Home on its scheduled days.</string>
+</resources>

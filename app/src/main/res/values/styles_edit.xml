@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Judul di dalam kartu, contoh: "Category" -->
+    <style name="Widget.HabitWell.EditLabel" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textColor">@color/primary_dark</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Judul kecil huruf besar, contoh: "TARGET GOAL" -->
+    <style name="Widget.HabitWell.EditCaption" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
+    <!-- Kotak isian abu-abu bergaris -->
+    <style name="Widget.HabitWell.EditField" parent="Widget.HabitWell.FormField">
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:background">@drawable/bg_edit_field</item>
+    </style>
+
+    <!-- Pilihan kategori tanpa ikon -->
+    <style name="Widget.HabitWell.EditChip" parent="Widget.HabitWell.CategoryChip">
+        <item name="chipBackgroundColor">@color/edit_chip_background</item>
+        <item name="chipIconVisible">false</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+</resources>

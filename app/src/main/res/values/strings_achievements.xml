@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ach_title">Your Achievements</string>
+    <string name="ach_subtitle">Celebrate every small progress.</string>
+    <string name="ach_unlocked_count">%1$d of %2$d Badges Unlocked</string>
+    <string name="ach_next">Next: %1$s</string>
+    <string name="ach_days_to_go">%1$d days to go</string>
+    <string name="ach_all">All</string>
+    <string name="ach_unlocked">Unlocked</string>
+    <string name="ach_locked">Locked</string>
+</resources>

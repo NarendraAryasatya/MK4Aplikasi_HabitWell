@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="date_chip">#FFE6E9E2</color>
+    <color name="progress_glow">#FFE4F9E9</color>
+    <color name="streak_start">#FFF8F0D5</color>
+    <color name="streak_end">#FFEFE8D2</color>
+    <color name="streak_icon_box">#FF66501D</color>
+    <color name="streak_flame">#FFE2C385</color>
+    <color name="quote_label">#FF7E9989</color>
+</resources>
